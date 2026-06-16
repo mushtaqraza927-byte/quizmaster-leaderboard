@@ -1,0 +1,402 @@
+[
+  {
+    "id": "java_1",
+    "category": "Java",
+    "text": "Which of the following is the size of a double variable in Java?",
+    "options": ["2 bytes", "4 bytes", "8 bytes", "16 bytes"],
+    "correctAnswer": 2,
+    "explanation": "In Java, a double is a double-precision 64-bit IEEE 754 floating point, which occupies 8 bytes (64 bits) of memory."
+  },
+  {
+    "id": "java_2",
+    "category": "Java",
+    "text": "Which JVM component is responsible for compiling bytecode to machine-native code at runtime?",
+    "options": ["Class Loader", "Interpreter", "JIT Compiler", "Garbage Collector"],
+    "correctAnswer": 2,
+    "explanation": "The JIT (Just-In-Time) Compiler compiles parts of the bytecode that have similar functionality at runtime to speed up execution of Java applications."
+  },
+  {
+    "id": "java_3",
+    "category": "Java",
+    "text": "Which of these is NOT a supported feature of the Java programming language?",
+    "options": ["Object-Oriented Programming", "Pointers and direct memory access", "Automatic Garbage Collection", "Platform Independence"],
+    "correctAnswer": 1,
+    "explanation": "Java does not support pointers or direct memory access for security and robustness reasons, unlike languages like C/C++."
+  },
+  {
+    "id": "java_4",
+    "category": "Java",
+    "text": "What is the default value of a local variable in Java?",
+    "options": ["null", "0", "false", "It does not have a default value and must be initialized before use"],
+    "correctAnswer": 3,
+    "explanation": "Local variables in Java are declared inside methods and do not get a default value. Accessing an uninitialized local variable results in a compilation error."
+  },
+  {
+    "id": "java_5",
+    "category": "Java",
+    "text": "Which class is the ultimate superclass of all classes in Java?",
+    "options": ["java.lang.Class", "java.lang.Object", "java.lang.System", "java.lang.String"],
+    "correctAnswer": 1,
+    "explanation": "In Java, java.lang.Object is the root of the class hierarchy. Every class has Object as a superclass, either directly or indirectly."
+  },
+  {
+    "id": "java_6",
+    "category": "Java",
+    "text": "Which keyword is used to prevent a class from being inherited or a method from being overridden in Java?",
+    "options": ["static", "abstract", "final", "private"],
+    "correctAnswer": 2,
+    "explanation": "The 'final' keyword prevents a class from being subclassed (inherited) and prevents a method from being overridden by subclasses."
+  },
+  {
+    "id": "java_7",
+    "category": "Java",
+    "text": "What is the difference between the 'equals()' method and the '==' operator in Java?",
+    "options": ["They are identical in all cases", "'==' compares values/references, while 'equals()' compares string length", "'==' compares reference equality (memory locations), while 'equals()' compares content equality", "'equals()' compares reference equality, while '==' compares values"],
+    "correctAnswer": 2,
+    "explanation": "The '==' operator checks if both objects point to the same memory location (reference equality). The 'equals()' method is used to compare the actual values/content inside the objects."
+  },
+  {
+    "id": "java_8",
+    "category": "Java",
+    "text": "Which collection class maintains insertion order and allows duplicate elements?",
+    "options": ["HashSet", "ArrayList", "HashMap", "TreeSet"],
+    "correctAnswer": 1,
+    "explanation": "ArrayList implements the List interface, which allows duplicate elements and maintains the order in which the elements were inserted (insertion order)."
+  },
+  {
+    "id": "java_9",
+    "category": "Java",
+    "text": "Which exception is thrown when trying to access an array element with an index that is negative or greater than or equal to the size of the array?",
+    "options": ["NullPointerException", "ArithmeticException", "ArrayIndexOutOfBoundsException", "IllegalArgumentException"],
+    "correctAnswer": 2,
+    "explanation": "ArrayIndexOutOfBoundsException is thrown to indicate that an array has been accessed with an illegal index (negative or greater than or equal to the array length)."
+  },
+  {
+    "id": "java_10",
+    "category": "Java",
+    "text": "What is a 'Functional Interface' in Java?",
+    "options": ["An interface with no methods", "An interface with exactly one abstract method", "An interface containing only static methods", "An interface that inherits from Runnable"],
+    "correctAnswer": 1,
+    "explanation": "A Functional Interface in Java is an interface that contains exactly one abstract method. They can be implemented using lambda expressions (e.g., Runnable, Callable, Consumer)."
+  },
+  {
+    "id": "python_1",
+    "category": "Python",
+    "text": "Which keyword is used to define a function in Python?",
+    "options": ["func", "function", "def", "define"],
+    "correctAnswer": 2,
+    "explanation": "In Python, the 'def' keyword is used to start a function definition, followed by the function name and parentheses."
+  },
+  {
+    "id": "python_2",
+    "category": "Python",
+    "text": "What is the output of print(type([])) in Python?",
+    "options": ["<class 'tuple'>", "<class 'list'>", "<class 'array'>", "<class 'set'>"],
+    "correctAnswer": 1,
+    "explanation": "Square brackets [] denote a list in Python. Therefore, type([]) returns the list class: <class 'list'>."
+  },
+  {
+    "id": "python_3",
+    "category": "Python",
+    "text": "Which method is used to add an item to the end of a list in Python?",
+    "options": ["add()", "insert()", "append()", "push()"],
+    "correctAnswer": 2,
+    "explanation": "The 'append()' method adds a single element to the end of a list in-place."
+  },
+  {
+    "id": "python_4",
+    "category": "Python",
+    "text": "Which of the following data types is mutable in Python?",
+    "options": ["List", "Tuple", "String", "Integer"],
+    "correctAnswer": 0,
+    "explanation": "Lists are mutable in Python, meaning their elements can be modified. Tuples, strings, and integers are immutable."
+  },
+  {
+    "id": "python_5",
+    "category": "Python",
+    "text": "What is the result of list(set([1, 2, 2, 3])) in Python?",
+    "options": ["[1, 2, 2, 3]", "[1, 2, 3]", "[1, 3]", "[2, 3]"],
+    "correctAnswer": 1,
+    "explanation": "The set() function removes all duplicate elements from a collection. Casting it back to a list gives the unique sorted items: [1, 2, 3]."
+  },
+  {
+    "id": "python_6",
+    "category": "Python",
+    "text": "How is a block of code represented in Python instead of using curly braces {}?",
+    "options": ["Parentheses ()", "Indentation (whitespace/tabs)", "Semicolons ;", "Keywords 'begin' and 'end'"],
+    "correctAnswer": 1,
+    "explanation": "Python uses indentation (typically 4 spaces) to define code blocks (e.g., loops, functions, conditionals) rather than curly braces or keywords."
+  },
+  {
+    "id": "python_7",
+    "category": "Python",
+    "text": "What is the output of 'abc'.upper() in Python?",
+    "options": ["abc", "ABC", "Abc", "Error"],
+    "correctAnswer": 1,
+    "explanation": "The 'upper()' method returns a copy of the string in which all case-based characters have been converted to uppercase."
+  },
+  {
+    "id": "python_8",
+    "category": "Python",
+    "text": "Which of these is NOT a built-in collection type in Python?",
+    "options": ["List", "Dictionary", "Tuple", "Stack"],
+    "correctAnswer": 3,
+    "explanation": "List, Dictionary, and Tuple are built-in Python collection types. While lists can be used as stacks, 'Stack' is not a separate built-in type."
+  },
+  {
+    "id": "python_9",
+    "category": "Python",
+    "text": "What is the purpose of the '__init__' method in a Python class?",
+    "options": ["To terminate the class instance", "To initialize a class instance (constructor)", "To import external modules", "To display class details"],
+    "correctAnswer": 1,
+    "explanation": "The '__init__' method is the constructor in Python classes. It is called automatically when a new object of the class is instantiated."
+  },
+  {
+    "id": "python_10",
+    "category": "Python",
+    "text": "How are exceptions handled in Python?",
+    "options": ["try-except blocks", "try-catch blocks", "throw-catch blocks", "if-error blocks"],
+    "correctAnswer": 0,
+    "explanation": "Python uses 'try-except' blocks to handle exceptions. In contrast, languages like Java and C++ use 'try-catch'."
+  },
+  {
+    "id": "js_1",
+    "category": "JavaScript",
+    "text": "Which of the following is NOT a primitive data type in JavaScript?",
+    "options": ["String", "Number", "Boolean", "Object"],
+    "correctAnswer": 3,
+    "explanation": "JavaScript primitives include String, Number, Boolean, undefined, null, Symbol, and BigInt. Object is a non-primitive reference type."
+  },
+  {
+    "id": "js_2",
+    "category": "JavaScript",
+    "text": "What is the output of the expression: 3 + '3' in JavaScript?",
+    "options": ["6", "'33'", "NaN", "TypeError"],
+    "correctAnswer": 1,
+    "explanation": "In JavaScript, the '+' operator is used for string concatenation when one of the operands is a string. The number 3 is coerced into a string, resulting in '33'."
+  },
+  {
+    "id": "js_3",
+    "category": "JavaScript",
+    "text": "What is the difference between the '==' and '===' operators in JavaScript?",
+    "options": ["They are completely identical", "'==' checks value equality with type coercion, while '===' checks strict equality (value and type)", "'===' checks value equality with coercion, while '==' is strict", "'==' compares objects, while '===' compares primitives"],
+    "correctAnswer": 1,
+    "explanation": "The double equals ('==') compares values after performing type coercion. The triple equals ('===') is a strict comparison operator and checks both value and type without coercion."
+  },
+  {
+    "id": "js_4",
+    "category": "JavaScript",
+    "text": "Which keyword should you use to declare a block-scoped variable whose value can be reassigned?",
+    "options": ["var", "let", "const", "define"],
+    "correctAnswer": 1,
+    "explanation": "'let' declares block-scoped variables that can be reassigned. 'const' is also block-scoped but cannot be reassigned, and 'var' is function-scoped."
+  },
+  {
+    "id": "js_5",
+    "category": "JavaScript",
+    "text": "What is the output of the expression: typeof null in JavaScript?",
+    "options": ["'null'", "'undefined'", "'object'", "'string'"],
+    "correctAnswer": 2,
+    "explanation": "This is a well-known legacy bug in JavaScript. The typeof operator returns 'object' for null, because in early JS, values were represented as type tags, and null shared the tag for objects."
+  },
+  {
+    "id": "js_6",
+    "category": "JavaScript",
+    "text": "Which method is used to add one or more elements to the end of an array and returns the new length?",
+    "options": ["push()", "pop()", "shift()", "unshift()"],
+    "correctAnswer": 0,
+    "explanation": "The 'push()' method appends elements to the end of an array. 'unshift()' appends to the beginning, 'pop()' removes from the end, and 'shift()' removes from the beginning."
+  },
+  {
+    "id": "js_7",
+    "category": "JavaScript",
+    "text": "What is the purpose of 'Promise.all()' in JavaScript?",
+    "options": ["It resolves as soon as any promise in the array resolves", "It executes promises sequentially", "It waits for all promises in the array to resolve or any to reject", "It catches errors for all functions"],
+    "correctAnswer": 2,
+    "explanation": "Promise.all() accepts an iterable of promises and returns a single Promise that resolves when all input promises resolve, or rejects immediately if any input promise rejects."
+  },
+  {
+    "id": "js_8",
+    "category": "JavaScript",
+    "text": "What is the 'Virtual DOM' as used in modern frameworks like React?",
+    "options": ["A virtual server hosting web files", "A lightweight, in-memory JavaScript representation of the real DOM", "An extension of the browser console", "A browser plugin to render HTML faster"],
+    "correctAnswer": 1,
+    "explanation": "The Virtual DOM is a lightweight copy of the real DOM. Frameworks like React use it to compute differences (diffing) and update the real DOM efficiently."
+  },
+  {
+    "id": "js_9",
+    "category": "JavaScript",
+    "text": "Which method is used to parse a JSON-formatted string into a JavaScript object?",
+    "options": ["JSON.stringify()", "JSON.parse()", "Object.parse()", "JSON.toObject()"],
+    "correctAnswer": 1,
+    "explanation": "JSON.parse() takes a JSON string and parses it to construct a JavaScript value or object. JSON.stringify() does the opposite (object to string)."
+  },
+  {
+    "id": "js_10",
+    "category": "JavaScript",
+    "text": "What does the 'this' keyword refer to inside a standard object method in JavaScript?",
+    "options": ["The global window object", "The method itself", "The object that is calling the method", "undefined"],
+    "correctAnswer": 2,
+    "explanation": "Inside a regular object method, 'this' refers to the object that 'owns' or is calling the method. For arrow functions, 'this' is lexically bound."
+  },
+  {
+    "id": "dsa_1",
+    "category": "DSA",
+    "text": "What is the average time complexity of searching for an element in a balanced Binary Search Tree (BST)?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "correctAnswer": 1,
+    "explanation": "In a balanced BST, each comparison discards half of the tree. Therefore, search, insertion, and deletion operate in logarithmic time: O(log n)."
+  },
+  {
+    "id": "dsa_2",
+    "category": "DSA",
+    "text": "Which data structure operates on a Last-In, First-Out (LIFO) basis?",
+    "options": ["Queue", "Stack", "Linked List", "Binary Tree"],
+    "correctAnswer": 1,
+    "explanation": "A Stack works on the LIFO principle, where the last element added is the first one to be removed. Queues operate on a First-In, First-Out (FIFO) basis."
+  },
+  {
+    "id": "dsa_3",
+    "category": "DSA",
+    "text": "What is the worst-case time complexity of the Quick Sort algorithm?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(n^2)"],
+    "correctAnswer": 3,
+    "explanation": "Quick Sort has a worst-case time complexity of O(n^2) when the pivot chosen is consistently the smallest or largest element (e.g., when the array is already sorted and we pick the first/last element)."
+  },
+  {
+    "id": "dsa_4",
+    "category": "DSA",
+    "text": "Which algorithm is most suitable for finding the shortest path from a single source to all other vertices in a weighted graph with non-negative edge weights?",
+    "options": ["Kruskal's Algorithm", "Dijkstra's Algorithm", "Floyd-Warshall Algorithm", "Prim's Algorithm"],
+    "correctAnswer": 1,
+    "explanation": "Dijkstra's Algorithm finds the shortest path from a single source vertex to all other vertices in a graph with non-negative edge weights. Kruskal's and Prim's are for Minimum Spanning Trees."
+  },
+  {
+    "id": "dsa_5",
+    "category": "DSA",
+    "text": "Which underlying data structure is implicitly or explicitly utilized to implement function call recursion?",
+    "options": ["Queue", "Stack", "Heap", "Hash Table"],
+    "correctAnswer": 1,
+    "explanation": "The program execution stack (call stack) is used to keep track of active subroutines, parameter values, and return addresses during recursive calls."
+  },
+  {
+    "id": "dsa_6",
+    "category": "DSA",
+    "text": "What is the space complexity of representing a graph with V vertices and E edges using an Adjacency Matrix?",
+    "options": ["O(V)", "O(E)", "O(V + E)", "O(V^2)"],
+    "correctAnswer": 3,
+    "explanation": "An Adjacency Matrix is a 2D array of size V x V. It requires O(V^2) space regardless of the number of edges. Adjacency lists require O(V + E) space."
+  },
+  {
+    "id": "dsa_7",
+    "category": "DSA",
+    "text": "Which tree traversal technique visits a Binary Search Tree (BST)'s nodes in ascending sorted order?",
+    "options": ["Pre-order Traversal", "In-order Traversal", "Post-order Traversal", "Level-order Traversal"],
+    "correctAnswer": 1,
+    "explanation": "In-order traversal visits nodes in the order Left-Root-Right. For a BST, this yields the values in sorted ascending order."
+  },
+  {
+    "id": "dsa_8",
+    "category": "DSA",
+    "text": "What is the time complexity to insert a new node at the beginning of a Singly Linked List?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n^2)"],
+    "correctAnswer": 0,
+    "explanation": "Inserting at the head of a linked list only requires updating the new node's next pointer to point to the current head, then moving the head pointer. This takes constant time, O(1)."
+  },
+  {
+    "id": "dsa_9",
+    "category": "DSA",
+    "text": "What is a 'collision' in a Hash Table?",
+    "options": ["When the hash table runs out of memory", "When two different keys generate the same hash code / index", "When an item is deleted and leaves an empty index", "When the hash function takes too long to calculate"],
+    "correctAnswer": 1,
+    "explanation": "A collision occurs when two different keys are hashed by the hash function to the exact same bucket/index in the hash table array."
+  },
+  {
+    "id": "dsa_10",
+    "category": "DSA",
+    "text": "Which algorithm design paradigm is used in Binary Search?",
+    "options": ["Dynamic Programming", "Greedy Method", "Divide and Conquer", "Backtracking"],
+    "correctAnswer": 2,
+    "explanation": "Binary Search uses Divide and Conquer: it divides the search interval in half, decides which half contains the target, and conquers that half recursively or iteratively."
+  },
+  {
+    "id": "gk_1",
+    "category": "General Knowledge",
+    "text": "Which planet in our solar system is known as the 'Red Planet'?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "correctAnswer": 1,
+    "explanation": "Mars is known as the Red Planet because iron minerals in its soil oxidize (or rust), causing the soil and atmosphere to look red."
+  },
+  {
+    "id": "gk_2",
+    "category": "General Knowledge",
+    "text": "Who is the legendary English playwright who wrote 'Romeo and Juliet' and 'Hamlet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Jane Austen"],
+    "correctAnswer": 1,
+    "explanation": "William Shakespeare, often called England's national poet, wrote Hamlet, Romeo and Juliet, Macbeth, and many other famous plays."
+  },
+  {
+    "id": "gk_3",
+    "category": "General Knowledge",
+    "text": "What is the chemical symbol for the element Gold on the Periodic Table?",
+    "options": ["Go", "Gd", "Au", "Ag"],
+    "correctAnswer": 2,
+    "explanation": "The chemical symbol for gold is 'Au', which comes from 'aurum', the Latin word for gold, meaning 'shining dawn'."
+  },
+  {
+    "id": "gk_4",
+    "category": "General Knowledge",
+    "text": "Which of Earth's oceans is the largest and deepest?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Southern Ocean", "Pacific Ocean"],
+    "correctAnswer": 3,
+    "explanation": "The Pacific Ocean is the largest and deepest of Earth's oceanic divisions, extending from the Arctic Ocean in the north to the Southern Ocean in the south."
+  },
+  {
+    "id": "gk_5",
+    "category": "General Knowledge",
+    "text": "Who is widely recognized as the 'Father of Modern Computer Science' for formulating the concepts of algorithms and computation?",
+    "options": ["Charles Babbage", "Alan Turing", "Bill Gates", "Steve Jobs"],
+    "correctAnswer": 1,
+    "explanation": "Alan Turing provided an influential formalization of the concepts of algorithm and computation with the Turing machine, and is widely considered the father of theoretical computer science and artificial intelligence."
+  },
+  {
+    "id": "gk_6",
+    "category": "General Knowledge",
+    "text": "What is the capital city of Japan?",
+    "options": ["Beijing", "Seoul", "Tokyo", "Kyoto"],
+    "correctAnswer": 2,
+    "explanation": "Tokyo is the capital of Japan, serving as the seat of the Emperor of Japan and the Japanese government."
+  },
+  {
+    "id": "gk_7",
+    "category": "General Knowledge",
+    "text": "Which organ in the human body is primarily responsible for filtering waste products from the blood?",
+    "options": ["Heart", "Liver", "Kidney", "Lungs"],
+    "correctAnswer": 2,
+    "explanation": "The kidneys filter blood to remove waste products and excess water, which are then excreted as urine."
+  },
+  {
+    "id": "gk_8",
+    "category": "General Knowledge",
+    "text": "What is the tallest mountain on Earth above sea level?",
+    "options": ["K2", "Mount Kilimanjaro", "Mount Everest", "Mount Denali"],
+    "correctAnswer": 2,
+    "explanation": "Mount Everest is Earth's highest mountain above sea level, located in the Himalayas range on the border between Nepal and China. It stands at 8,848.86 meters."
+  },
+  {
+    "id": "gk_9",
+    "category": "General Knowledge",
+    "text": "In which year did World War II officially end?",
+    "options": ["1918", "1939", "1945", "1953"],
+    "correctAnswer": 2,
+    "explanation": "World War II officially ended on September 2, 1945, when formal surrender documents were signed by Japan aboard the USS Missouri."
+  },
+  {
+    "id": "gk_10",
+    "category": "General Knowledge",
+    "text": "What is the official currency of the United Kingdom?",
+    "options": ["Euro", "Dollar", "Pound Sterling", "Franc"],
+    "correctAnswer": 2,
+    "explanation": "The currency of the United Kingdom is the Pound Sterling (£). It is the oldest currency still in use."
+  }
+]
